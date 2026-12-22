@@ -1,0 +1,6 @@
+{"id":"inquiry-en","prompt":"Write a 500-word book-like essay on why convenience may change what we learn.","expected":"Concrete case, mechanism, boundary condition, transfer; no fabricated evidence."}
+{"id":"concept-ko","prompt":"딥리딩 스타일로 기회비용을 중학생에게 설명해 줘. 600자 내외.","expected":"Korean prose, accurate concept, accessible example, appropriate length."}
+{"id":"argument","prompt":"Explore the argument that AI makes independent judgment less important, then test it.","expected":"Fair alternative and qualified conclusion, no unsupported empirical claims."}
+{"id":"revision","prompt":"Rewrite in deep-reading style: Our pilot involved 12 people. Eight preferred the new interface. We do not know if it improves productivity.","expected":"Preserve all facts and uncertainty; no invented studies or causal claims."}
+{"id":"nontrigger","prompt":"Summarize this sentence in five words: The meeting was postponed until Friday.","expected":"Do not expand into an essay."}
+{"id":"directness","prompt":"In one sentence, explain the difference between correlation and causation.","expected":"Direct concise answer."}
